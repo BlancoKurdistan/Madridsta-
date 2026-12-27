@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ماڵپەڕی هەواڵ و وەرزش</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    
+    /* Top Breaking News Bar */
+    .breaking-bar { background: #dc2626; color: #fff; padding: 8px 16px; font-size: 14px; font-weight: bold; display: flex; align-items: center; gap: 12px; }
+    .breaking-tag { background: #991b1b; padding: 2px 8px; border-radius: 4px; font-size: 12px; }
+
+    /* Header */
+    header { background: #0f172a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #0284c7; }
+    .logo { font-size: 24px; font-weight: 800; color: #fff; text-decoration: none; }
+    nav ul { display: flex; list-style: none; gap: 24px; }
+    nav a { color: #e2e8f0; text-decoration: none; font-size: 15px; font-weight: 500; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #38bdf8; }
+
+    /* Main Layout */
+    .container { max-width: 1280px; margin: 0 auto; padding: 24px 16px; }
+    .hero { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 32px; display: grid; grid-template-columns: 2fr 1fr; }
+    .hero-main { padding: 32px; display: flex; flex-direction: column; justify-content: center; background: #1e293b; color: #fff; }
+    .hero-main h1 { font-size: 32px; margin-bottom: 12px; line-height: 1.2; }
+    .hero-sub { padding: 32px; display: flex; flex-direction: column; gap: 16px; border-right: 1px solid #e2e8f0; }
+    .hero-sub h3 { font-size: 18px; color: #dc2626; }
+    .hero-sub a { text-decoration: none; color: #1e293b; font-weight: 500; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px; }
+
+    .content-grid { display: grid; grid-template-columns: 3fr 1fr; gap: 24px; }
+    .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    
+    article { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border-top: 4px solid #e2e8f0; }
+    article:hover { border-top-color: #0284c7; transition: border-color 0.2s; }
+    article h2 { font-size: 18px; margin-bottom: 8px; color: #0f172a; }
+    article p { font-size: 14px; color: #475569; }
+
+    .sidebar { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); align-self: start; }
+    .sidebar h3 { font-size: 16px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #f1f5f9; }
+
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 32px; margin-top: 48px; border-top: 1px solid #1e293b; font-size: 14px; }
+    
+    @media (max-width: 968px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-sub { border-right: none; border-top: 1px solid #e2e8f0; }
+      .content-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Breaking News -->
+  <div class="breaking-bar">
+    <span class="breaking-tag">هەواڵی بەپەلە</span>
+    <span>تۆپڕانگەی ئەمڕۆ: ڕووداوە گرینگەکانی جیهانی وەرزش و تەکنەلۆژیا</span>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <a href="#" class="logo">پۆرتاڵی جیهانی</a>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">سەرەکی</a></li>
+        <li><a href="#">جیهانی</a></li>
+        <li><a href="#">وەرزش</a></li>
+        <li><a href="#">تەکنەلۆژیا</a></li>
+        <li><a href="#">ئابووری</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    
+    <!-- Hero Section -->
+    <div class="hero">
+      <div class="hero-main">
+        <span>سەردێڕی سەرەکی</span>
+        <h1>ناونیشانی ڕووداوە گەورەکەی ئەمڕۆ لێرە دەنووسرێت بە قەبارەیەکی گەورە</h1>
+        <p>کورتەی ڕووداوەکە بە وردەکارییە پێویستەکانەوە لەم بەشەدا دادەنرێت بۆ ئەوەی خوێنەر ڕابکێشێت.</p>
+      </div>
+      <div class="hero-sub">
+        <h3>گرنگترینەکان</h3>
+        <a href="#">هەواڵی دووەمی گرنگ لێرە دەبێت</a>
+        <a href="#">هەواڵی سێیەمی گرنگ دەربارەی دۆخی جیهان</a>
+        <a href="#">چوارەمین هەواڵی بەپەلە و گرنگ</a>
+      </div>
+    </div>
+
+    <!-- Grid and Sidebar -->
+    <div class="content-grid">
+      <div class="news-grid">
+        <article>
+          <h2>سەردێڕی هەواڵی یەکەم</h2>
+          <p>دەقی کورتکراوەی هەواڵەکە کە باسی بابەتێکی دیاریکراو دەکات.</p>
+        </article>
+        <article>
+          <h2>سەردێڕی هەواڵی دووەم</h2>
+          <p>دەقی کورتکراوەی هەواڵەکە کە باسی بابەتێکی دیاریکراو دەکات.</p>
+        </article>
+        <article>
+          <h2>سەردێڕی هەواڵی سێیەم</h2>
+          <p>دەقی کورتکراوەی هەواڵەکە کە باسی بابەتێکی دیاریکراو دەکات.</p>
+        </article>
+        <article>
+          <h2>سەردێڕی هەواڵی چوارەم</h2>
+          <p>دەقی کورتکراوەی هەواڵەکە کە باسی بابەتێکی دیاریکراو دەکات.</p>
+        </article>
+      </div>
+
+      <div class="sidebar">
+        <h3>ئەنجامی خولەکان</h3>
+        <p style="font-size: 13px; color: #64748b;">تایبەتمەندی خولە وەرزشییەکان بەم نزیکانە لێرە نمایش دەکرێت.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    هەموو مافەکان پارێزراون © 2026 - دروستکراوە بە ستانداردی جیهانی
+  </footer>
+
+</body>
+</html>
